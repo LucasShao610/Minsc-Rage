@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<stats stat_object_definition_id="b923d561-af5a-47d5-b34a-f4c4fb8c4dcc">
+  <stat_objects>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="Name" type="NameTableFieldDefinition" value="New_Stat_3" />
+        <field name="UUID" type="IdTableFieldDefinition" value="e1b629bc-7340-4fe6-81a4-834a838ff5c5" />
+        <field name="NameFS" type="FixedStringTableFieldDefinition" value="Minsc" />
+        <field name="Unique" type="BoolTableFieldDefinition" value="True" />
+        <field name="AvailableInCharacterCreation" type="EnumerationTableFieldDefinition" value="2" enumeration_type_name="CharacterCreatorAvailabilityType" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h5fa74864gae7bg4a5fg8dfega9af07431c42" version="1" />
+        <field name="BodyType" type="EnumerationTableFieldDefinition" value="0" enumeration_type_name="BodyType" />
+        <field name="RaceUUID" type="GuidTableFieldDefinition" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+        <field name="ClassUUID" type="GuidTableFieldDefinition" value="36be18ba-23db-4dff-bfa6-ae105ce43144" />
+        <field name="SubClassUUID" type="GuidTableFieldDefinition" value="0aa1cff9-c45f-4d00-a95b-99a7aa96dd06" />
+        <field name="GlobalTemplate" type="GuidTableFieldDefinition" value="0de603c5-42e2-4811-9dad-f652de080eba" />
+        <field name="Passives" type="StringTableFieldDefinition" value="DeathSavingThrows;MR_Minsc_Rage_Passive" />
+        <field name="ReallyTags" type="GuidObjectListTableFieldDefinition" value="aeb694fc-83fb-452d-819a-b97ba442dc42" />
+        <field name="AppearanceLocked" type="BoolTableFieldDefinition" value="True" />
+        <field name="BodyShape" type="EnumerationTableFieldDefinition" value="0" enumeration_type_name="BodyShape" />
+        <field name="BackgroundUUID" type="GuidTableFieldDefinition" value="efcb0b57-5d5a-4a54-a7b3-a618829fe379" />
+      </fields>
+    </stat_object>
+  </stat_objects>
+</stats>

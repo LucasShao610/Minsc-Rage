@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<contentList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <content contentuid="ha054aab5gffc9g4998g9b2ag2824d5ae7fe4" version="3">Minsc can enter a &lt;LSTag Type="Spell" Tooltip="Shout_Rage"&gt;Rage&lt;/LSTag&gt; even if he isn't a Barbarian. He has [1] Rage Charges, which are restored after a Long Rest.&lt;br&gt;&lt;br&gt;If he becomes a Barbarian, this is replaced by the Barbarian's Rage.</content>
+</contentList>

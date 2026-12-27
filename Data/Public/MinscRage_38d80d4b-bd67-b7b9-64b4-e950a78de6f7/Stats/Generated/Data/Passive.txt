@@ -1,0 +1,8 @@
+new entry "MR_Minsc_Rage_Passive"
+type "PassiveData"
+using "RageUnlock"
+data "Description" "ha054aab5gffc9g4998g9b2ag2824d5ae7fe4;3"
+data "DescriptionParams" "3"
+data "Properties" "Highlighted"
+data "Boosts" "IF(not ClassLevelHigherOrEqualThan(1, 'Barbarian', context.Source)):UnlockSpell(Shout_Rage);IF(not ClassLevelHigherOrEqualThan(1, 'Barbarian', context.Source)):ActionResource(Rage,3,0);"
+
