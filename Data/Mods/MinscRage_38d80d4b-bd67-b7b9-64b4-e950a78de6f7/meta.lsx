@@ -18,9 +18,9 @@
                     </children>
                 </node>
                 <node id="ModuleInfo">
-                    <attribute id="Author" type="LSString" value=""/>
+                    <attribute id="Author" type="LSString" value="Soam610"/>
                     <attribute id="CharacterCreationLevelName" type="FixedString" value=""/>
-                    <attribute id="Description" type="LSString" value=""/>
+                    <attribute id="Description" type="LSString" value="This mod lets Minsc Rage without being a Barbarian, because it fits his character. He has 3 Rage Charges, which are restored after a Long Rest. If he becomes a Barbarian, this is replaced by the Barbarian&apos;s Rage."/>
                     <attribute id="FileSize" type="uint64" value="3182"/>
                     <attribute id="Folder" type="LSString" value="MinscRage_38d80d4b-bd67-b7b9-64b4-e950a78de6f7"/>
                     <attribute id="LobbyLevelName" type="FixedString" value=""/>

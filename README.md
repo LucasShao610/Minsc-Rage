@@ -36,6 +36,10 @@ The mod was made in Larian's official Baldur's Gate 3 Toolkit. It has two parts:
 
 To open it in the Toolkit, copy the contents of [`Data`](Data) into the game's own `Data` folder.
 
+## Licence
+
+[MIT](LICENSE). This covers my work on the mod, not Baldur's Gate 3 itself.
+
 ---
 
 This is an unofficial fan-made mod. Baldur's Gate 3 and its characters belong to their respective owners.
