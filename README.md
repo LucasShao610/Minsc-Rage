@@ -1,6 +1,7 @@
 # Minsc Rage
 
-A small Baldur's Gate 3 mod that gives Minsc a unique Rage ability that he can use even when he has not been reclassed into a Barbarian, similar to the older Baldur's Gate games. (I think I haven't played them.)
+A small Baldur's Gate 3 mod that gives Minsc a unique Rage ability that he can use even when he has not been reclassed into a Barbarian, similar to the older Baldur's Gate games. (I think. I haven't played them.)
+This mod was made to translate a piece of his character backstory to gameplay.
 
 ## What it does
 
@@ -29,6 +30,9 @@ The mod was made in Larian's official Baldur's Gate 3 Toolkit. It has two parts:
 
 - **A change to Minsc's origin**, in [`Origins.lsx`](Data/Public/MinscRage_38d80d4b-bd67-b7b9-64b4-e950a78de6f7/Origins/Origins.lsx), which adds that passive to him.
 
+```
+<attribute id="Passives" type="LSString" value="DeathSavingThrows;MR_Minsc_Rage_Passive"/>
+```
 ## Licence
 
 [MIT](LICENSE). This covers my work on the mod, not Baldur's Gate 3 itself.
