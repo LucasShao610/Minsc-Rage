@@ -13,7 +13,7 @@ Nobody else is affected.
 
 It has no other requirements, and doesn't need Script Extender.
 
-##Conflicts with other mods
+## Potential Conflicts
 
 Another mod that edits Minsc's origin may conflict with this one.
 
